@@ -1,4 +1,17 @@
 const memberProfiles = {
+  "leyla": {
+    name: "Leyla",
+    title: "Youth Sustainable Lifestyle & Creative Culture Ambassador",
+    lead: "I help make sustainability feel expressive rather than restrictive—using fashion, movement, music, and youth culture to show that environmentally conscious living can be creative, social, and desirable.",
+    image: "assets/images/Team%20members/Leyla/Image8.jpeg",
+    imageAlt: "Portrait of Leyla",
+    description: [
+      "I have always understood creativity as the ability to see value where others see waste. As a child, I spent hours sewing clothes for my dolls, often using old garments that had already been turned into household rags. To me, they were not useless materials; they were fabric waiting for a new identity.",
+      "That instinct now shapes my work as a Youth Sustainable Lifestyle & Creative Culture Ambassador. I challenge the idea that environmental responsibility must feel boring, restrictive, or disconnected from everyday life. Instead, I explore how sustainability can become part of the way young people dress, move, listen to music, create, and express themselves.",
+      "Through Youth Collective, I help develop fashion upcycling activities, movement-based events, creative campaigns, and youth-led experiences that make sustainable choices visible and culturally relevant. My goal is not simply to tell people to consume less, but to help them want a lifestyle built around reuse, energy, community, and self-expression.",
+      "I believe lasting environmental change begins when people no longer experience sustainability as a sacrifice. It becomes powerful when it feels natural, personal, and worth sharing with others."
+    ]
+  },
   "leyli-dadashova": {
     name: "Leyli Dadashova",
     title: "Youth Researcher in Psychology and Emotional Communication",
