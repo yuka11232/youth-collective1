@@ -82,6 +82,18 @@ const memberProfiles = {
       "At The Youth Collective, my vision is to empower young people to think beyond conventional boundaries, approach challenges with an entrepreneurial mindset, and transform their ideas into purposeful, community-driven initiatives."
     ]
   },
+  "maksud-yusuf": {
+    name: "Maksud Yusuf",
+    title: "Developer & Environmental Innovator",
+    lead: "Helping the planet shouldn't require expensive technology.",
+    image: "assets/images/Team%20members/maksud/WhatsApp%20Image%202026-11-28%20at%2015.12.39%20(1).jpeg",
+    imageAlt: "Portrait of Maksud Yusuf",
+    description: [
+      "Maksud is a young developer from Baku whose work is guided by one idea: helping the planet shouldn't require expensive technology.",
+      "He built EcoLens, a free AI app that shows people in Azerbaijan how to recycle anything they photograph (30% of its first scans turned out to be hazardous or e-waste).",
+      "He also co-created EcoCatcher, a windcatcher built from recycled and solar-powered parts that, in his physics model, kept a room comfortable through a 44 °C day without grid power."
+    ]
+  },
   "fatima-ismayilzada": {
     name: "Fatima Ismayilzada",
     title: "Creative Expression & Gender Representation Ambassador",
