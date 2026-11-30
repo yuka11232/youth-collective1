@@ -70,6 +70,18 @@ const memberProfiles = {
       "Through my work with Youth Collective, I aim to explore real-world business challenges through research, critical analysis, and strategic thinking. My goal is to connect practical observations with broader questions about economics, entrepreneurship, and sustainable growth, encouraging young people to approach complex challenges with an analytical mindset and a deeper understanding of how business decisions influence the world around them."
     ]
   },
+  "hasan-habibzada": {
+    name: "Hasan Habibzada",
+    title: "Youth Economic Development & Social Innovation Ambassador",
+    lead: "Transforming cultural heritage and emerging technologies into meaningful economic opportunities.",
+    image: "assets/images/Team%20members/Hasan/IMG_20261130_150758.jpg.jpeg",
+    imageAlt: "Portrait of Hasan Habibzada",
+    description: [
+      "I am passionate about the intersection of economics, entrepreneurship, technology, and cultural preservation. My work explores how innovative business models, accessible education, and digital solutions can address real-world challenges while creating sustainable opportunities for local communities.",
+      "Through my initiatives, I aim to bridge the gap between Azerbaijan’s traditional industries and the modern economy, exploring how cultural heritage, logistics, and artificial intelligence can become drivers of inclusive economic development.",
+      "At The Youth Collective, my vision is to empower young people to think beyond conventional boundaries, approach challenges with an entrepreneurial mindset, and transform their ideas into purposeful, community-driven initiatives."
+    ]
+  },
   "fatima-ismayilzada": {
     name: "Fatima Ismayilzada",
     title: "Creative Expression & Gender Representation Ambassador",
@@ -147,12 +159,12 @@ const memberProfiles = {
   },
   "ilyas-taghiyev": {
     name: "Ilyas Taghiyev",
-    title: "Youth Data Science Educator & Children’s Learning Ambassador",
+    title: "Youth Data Science Educator & Children's Learning Ambassador",
     lead: "Turning numbers into a language every child can speak.",
     image: "assets/images/Team%20members/Ilyas%20Taghiyev/Image5.jpeg",
     imageAlt: "Portrait of Ilyas Taghiyev",
     description: [
-      "Ilyas is a young educator and data enthusiast from Baku whose work is guided by one idea: no child should grow up believing they are “not a math person.” He creates learning experiences for children and teenagers who often feel left behind by traditional lessons, including children with attention difficulties, younger students discovering technology for the first time and teens who are told what to think instead of how to think.",
+      "Ilyas is a young educator and data enthusiast from Baku whose work is guided by one idea: no child should grow up believing they are not a math person. He founded MathRoutes, a free math program where children with ADHD learn through drawing, cutting and building, and trained 20 teen mentors to run its sessions three times a week.",
       "At Youth Collective, Ilyas brings data science out of the classroom and into everyday life. His workshops connect ecology, sport and health with questions young people genuinely care about: Is our park getting cleaner? Does exercise really change how we feel? Can we trust what we read online? Participants learn to collect their own observations, look for patterns, test popular claims and use AI tools critically rather than blindly. The goal is not to produce statisticians, but confident young people who instinctively ask, “How do we know that?”",
       "Beyond Youth Collective, Ilyas has developed hands-on math programs for children with ADHD, cybersecurity lessons for primary-school pupils and science activities for younger students. Across all of them, he follows the same principle: start with the child, not the curriculum. Instead of long explanations, he builds short, tactile tasks that children can draw, cut, build and choose for themselves, and he mentors other teenagers to lead these sessions with care.",
       "Ilyas sees every lesson as a small experiment. He plans carefully, observes closely and is willing to change course when children show him something the plan did not expect. As a student of statistics, he knows that an average can look like success while hiding those who were left behind, so he pays attention to the quietest learner in the room as much as to the loudest.",
@@ -162,8 +174,8 @@ const memberProfiles = {
     accomplishments: [
       {
         title: "MathRoutes",
-        date: "Featured project · Mentioned on Mədəniyyət TV, 31.10.2026",
-        summary: "A free, non-profit math program for children aged 7–9 with ADHD, built around interactive paper cards that children color, draw on, cut out and arrange. Sessions are led by trained school-age mentors with a teacher present, and each one follows the same rhythm, ending with the question: “What helped you today?” After sessions with children, the cards are being reworked from their feedback, with the full set and a mentor’s guide to be published free. Visit mathroutes.vercel.app or see the full story on Our Impact.",
+        date: "Featured project · Presented on Mədəniyyət TV, 31.10.2026",
+        summary: "MathRoutes is a free math program for children with ADHD, ages 5–9. Children explore math through drawing, cutting and building. They create sequences with their own rules and challenge classmates to figure them out, practicing mathematical reasoning through play. Ilyas founded MathRoutes, drawing on Math-U-See and Beast Academy to create hands-on math tasks. He revised the task cards based on children's responses and trained 20 teen mentors to run sessions three times a week. The team has reached more than 2,000 children, and Ilyas was selected nationally to present MathRoutes on Mədəniyyət TV. Visit mathroutes.vercel.app or see the full story on Our Impact.",
         images: [
           "assets/images/Our%20impact/ImagesProjects/mathroutes/class-mentor-shows-card-800.webp",
           "assets/images/Our%20impact/ImagesProjects/mathroutes/wall-chalk-girl-800.webp",
